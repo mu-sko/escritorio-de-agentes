@@ -1,10 +1,10 @@
-# Time Perfil X: Analista do Instagram → Planejador de Conteúdo → Roteirista de Reels
+# Time da agência: Analista do Instagram → Planejador de Conteúdo → Roteirista de Reels
 
 > Três agentes que rodam em **cadeia numa única sessão**: o resultado de um vira a entrada do próximo. Entregam a pauta da semana com roteiros e legendas prontos para gravar. **Nunca publicam.**
 
 | | |
 |---|---|
-| **Negócio** | Perfil X Importa (perfil de Instagram que ensina importação) |
+| **Negócio** | Agência de redes sociais (perfil de Instagram que ensina importação) |
 | **Gatilho** | Todo domingo 17h52 |
 | **Ferramentas** | Claude in Chrome (Meta Business Suite, painel de afiliado, YouTube, Discord só leitura), Supermetrics (fallback de métricas), memória do projeto |
 | **Autonomia** | Total para rascunho. Publicar, comentar e mandar mensagem ficam com o humano. |
@@ -50,14 +50,14 @@ flowchart LR
 - Nicho fechado: ensinar importação e achados. Nada de réplica nem de "jeitinho" na alfândega.
 - Produto de marca é enquadrado como "achado" ou "alternativa", nunca "réplica".
 - Comunidade no Discord: **só leitura**. Nunca escreve nem reage pela conta do humano.
-- Usa o perfil do Chrome **da conta do Perfil X**, nunca o da conta pessoal (isolamento entre negócios).
+- Usa o perfil do Chrome **da conta da agência**, nunca o da conta pessoal (isolamento entre negócios).
 
 ## Saída
 
 Documento estruturado em `pautas/<domingo>` (ver [schema](../schemas/pauta.schema.json)) que o painel renderiza com botão "Copiar legenda", mais o evento `pauta-<AAAAMMDD>` e a notificação:
 
 ```text
-TIME PERFIL X
+TIME DA AGÊNCIA
 Semana: 18,4 mil de alcance, +212 seguidores. Melhor post: taxa explicada em 30s
 Terça (Reel): A taxa de 20% na prática
 Quinta (Reel): 3 erros do primeiro pedido

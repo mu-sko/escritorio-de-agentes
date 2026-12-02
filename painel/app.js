@@ -4,35 +4,35 @@ const STATUS={pronto:"Contratado",proximo:"Próximo",spec:"Spec feita",ideia:"Id
 const SPRITE=["..hhhh..",".hhhhhh.",".hssssh.",".sesess.",".ssssss.","..cccc..",".cccccc.",".cc..cc."];
 /* x,y = centro da mesa, em pixels da sala (200 x 120) */
 const AGENTS=[
- {id:"avaliador",curto:"Avaliador",nome:"Avaliador de Produtos",cargo:"Diz se uma oferta vale comprar",status:"pronto",hue:"#e8622c",hair:"#3a2a1c",x:40,y:64,area:"loja_x",
+ {id:"avaliador",curto:"Avaliador",nome:"Avaliador de Produtos",cargo:"Diz se uma oferta vale comprar",status:"pronto",hue:"#e8622c",hair:"#3a2a1c",x:40,y:64,area:"ecommerce",
   quando:"Sob demanda: você manda o link",onde:"Chrome do seu PC + Hunter HUB",autonomia:"Total (só analisa)",
   como:["Abre o link da loja pelo Chrome","Pré-filtro: varejo grande e histórico","Acha o catálogo no ML e lê o Hunter Spy","Concorrentes, Full e vencedor do catálogo","Simula o líquido real e o ROI","Veredito, quantidade, capital e link"],
-  regras:["ROI mínimo e alvo definidos pelo dono","Giro baixo só com ROI bem mais alto (exceção)","Preço alvo abaixo do Full quando houver","Dado só do bot = PENDENTE","Planilha Loja X como fonte reserva"]},
- {id:"financeiro",curto:"Financeiro",nome:"Relatório Financeiro",cargo:"Fecha a semana: lucro e o que fazer",status:"pronto",hue:"#2f8f4e",hair:"#1a1a1a",x:112,y:64,area:"loja_x",
+  regras:["ROI mínimo e alvo definidos pelo dono","Giro baixo só com ROI bem mais alto (exceção)","Preço alvo abaixo do Full quando houver","Dado só do bot = PENDENTE","Planilha E-commerce como fonte reserva"]},
+ {id:"financeiro",curto:"Financeiro",nome:"Relatório Financeiro",cargo:"Fecha a semana: lucro e o que fazer",status:"pronto",hue:"#2f8f4e",hair:"#1a1a1a",x:112,y:64,area:"ecommerce",
   quando:"Toda segunda 6h56",onde:"Nuvem (PC pode estar desligado)",autonomia:"Total (só lê dados)",
   como:["Lucro, margem e ROI da semana","Compara com a semana anterior","Anúncios abaixo do piso de ROI","Encalhados e capital parado","Catálogos que você está perdendo","3 ações da semana"],
   regras:["Só lê, nunca altera preço","Entrega: notificação + e-mail"]},
- {id:"vigia",curto:"Vigia",nome:"Vigia de Anúncios",cargo:"Protege a margem dos anúncios",status:"pronto",hue:"#c07a2c",hair:"#2b2b2b",x:40,y:156,area:"loja_x",
-  quando:"Todo dia 9h28 (o Sim aplica na hora)",onde:"Hunter + Chrome da Loja X",autonomia:"Sugere; aplica só com seu sim",
+ {id:"vigia",curto:"Vigia",nome:"Vigia de Anúncios",cargo:"Protege a margem dos anúncios",status:"pronto",hue:"#c07a2c",hair:"#2b2b2b",x:40,y:156,area:"ecommerce",
+  quando:"Todo dia 9h28 (o Sim aplica na hora)",onde:"Hunter + Chrome do e-commerce",autonomia:"Sugere; aplica só com seu sim",
   como:["Ganhando ou perdendo o catálogo, e por quanto","Custo real na planilha, payout no Hunter","Baixa até o piso de ROI (menor se parado há muito tempo)","Sobe preço quando o concorrente sumir ou subir","Recompra: avisa se o produto entra em promo no varejo","Proposta aparece aqui: o Sim aplica na hora"],
   regras:["Nunca muda preço sem o seu Sim","Proposta vence em 12h","Testa a troca no Hunter antes de aplicar","Hunter fora do ar: aplica pelo site do ML"]},
- {id:"pauteiro",curto:"Planejador",nome:"Planejador de Conteúdo",cargo:"Monta a semana de conteúdo",status:"pronto",hue:"#3d6fb6",hair:"#111",x:248,y:64,area:"perfil_x",
-  quando:"Domingo 17h52, logo depois do Analista",onde:"Nuvem + Chrome do seu PC",autonomia:"Total (rascunho)",como:["Lê o relatório do Métricas","Dúvidas que mais aparecem no Discord Perfil X Hub","O que os criadores de referência postaram","2 vídeos + 1 carrossel, com dia de gravar","Cada pauta diz por que entrou"],regras:["Nicho: ensinar importação e achados de lifestyle","Nada de réplica nem jeitinho na alfândega","Publicar é com você"]},
- {id:"roteirista",curto:"Roteirista",nome:"Roteirista de Reels",cargo:"Roteiro pronto pra gravar",status:"pronto",hue:"#7a4fb3",hair:"#4a2f1a",x:320,y:64,area:"perfil_x",
+ {id:"pauteiro",curto:"Planejador",nome:"Planejador de Conteúdo",cargo:"Monta a semana de conteúdo",status:"pronto",hue:"#3d6fb6",hair:"#111",x:248,y:64,area:"agencia",
+  quando:"Domingo 17h52, logo depois do Analista",onde:"Nuvem + Chrome do seu PC",autonomia:"Total (rascunho)",como:["Lê o relatório do Métricas","Dúvidas que mais aparecem no Discord Agência Hub","O que os criadores de referência postaram","2 vídeos + 1 carrossel, com dia de gravar","Cada pauta diz por que entrou"],regras:["Nicho: ensinar importação e achados de lifestyle","Nada de réplica nem jeitinho na alfândega","Publicar é com você"]},
+ {id:"roteirista",curto:"Roteirista",nome:"Roteirista de Reels",cargo:"Roteiro pronto pra gravar",status:"pronto",hue:"#7a4fb3",hair:"#4a2f1a",x:320,y:64,area:"agencia",
   quando:"Domingo, junto com a pauta",onde:"Nuvem",autonomia:"Total (rascunho)",como:["Gancho dos 3 primeiros segundos","Fala em frases curtas, do jeito que você fala","Texto na tela e cortes","Chamada final: Comenta PALAVRA (ManyChat)","Legenda e hashtags","Carrossel card a card"],regras:["Vídeo até 45s","Sem travessão","Tom educado no Instagram"]},
- {id:"metricas",curto:"Analista IG",nome:"Analista do Instagram",cargo:"O que funcionou no Instagram",status:"pronto",hue:"#2f8f8a",hair:"#222",x:248,y:156,area:"perfil_x",
+ {id:"metricas",curto:"Analista IG",nome:"Analista do Instagram",cargo:"O que funcionou no Instagram",status:"pronto",hue:"#2f8f8a",hair:"#222",x:248,y:156,area:"agencia",
   quando:"Domingo 17h52, abre a cadeia",onde:"Chrome (Meta Business Suite, CSSBuy, ByteMax, YouTube)",autonomia:"Total (só lê)",como:["Alcance, visualizações, salvos e compartilhamentos","Seguidores ganhos na semana","Melhor e pior post, com o porquê","Formato e tema que mais rendem","Passa tudo pro Pauteiro"],regras:["Só lê, nunca posta","Sem dado = diz que não tem"]},
- {id:"conciliador",curto:"Conciliador",nome:"Conciliador de Vendas",cargo:"Lança as vendas do ML na planilha",status:"pronto",hue:"#5a7d3a",hair:"#3a2a1c",x:112,y:156,area:"loja_x",
-  quando:"Toda segunda 7h50",onde:"Hunter + planilha Loja X",autonomia:"Total (só escreve vendas nas colunas R a Z)",como:["Puxa os pedidos novos no Hunter","Acha a linha da compra na planilha (FIFO)","Lança quantidade, preço, taxa, frete e data","Confere o líquido com o payout do Hunter","Avisa margem negativa, reembolso e recompra"],regras:["Nunca mexe da coluna AA em diante","Venda sem compra lançada: só avisa"]},
- {id:"gerente",curto:"Gerente",nome:"Gerente Geral",cargo:"Maestro: orquestra a Loja X e o Perfil X",status:"pronto",hue:"#6d5aa8",hair:"#555",x:180,y:64,area:"perfil_x",
-  quando:"Toda segunda 8h12, depois do Financeiro e do Conciliador",onde:"Nuvem (lê o escritório e a memória dos projetos)",autonomia:"Recomenda e dá o foco da semana a cada agente",como:["Lê tudo que o time registrou na semana","O que rendeu na Loja X e no Perfil X","Observações e melhorias de cada projeto","Onde pôr tempo e dinheiro: 3 ações","O que está travado esperando você","Alerta se algum agente parou de rodar","Manda o foco da semana pra cada agente"],regras:["Nunca compra, muda preço nem publica","Recado dele segue as regras de cada agente","Você pode responder ou desfazer qualquer foco"]}
+ {id:"conciliador",curto:"Conciliador",nome:"Conciliador de Vendas",cargo:"Lança as vendas do ML na planilha",status:"pronto",hue:"#5a7d3a",hair:"#3a2a1c",x:112,y:156,area:"ecommerce",
+  quando:"Toda segunda 7h50",onde:"Hunter + planilha do e-commerce",autonomia:"Total (só escreve vendas nas colunas R a Z)",como:["Puxa os pedidos novos no Hunter","Acha a linha da compra na planilha (FIFO)","Lança quantidade, preço, taxa, frete e data","Confere o líquido com o payout do Hunter","Avisa margem negativa, reembolso e recompra"],regras:["Nunca mexe da coluna AA em diante","Venda sem compra lançada: só avisa"]},
+ {id:"gerente",curto:"Gerente",nome:"Gerente Geral",cargo:"Maestro: orquestra o e-commerce e a agência",status:"pronto",hue:"#6d5aa8",hair:"#555",x:180,y:64,area:"agencia",
+  quando:"Toda segunda 8h12, depois do Financeiro e do Conciliador",onde:"Nuvem (lê o escritório e a memória dos projetos)",autonomia:"Recomenda e dá o foco da semana a cada agente",como:["Lê tudo que o time registrou na semana","O que rendeu na E-commerce e no Agência","Observações e melhorias de cada projeto","Onde pôr tempo e dinheiro: 3 ações","O que está travado esperando você","Alerta se algum agente parou de rodar","Manda o foco da semana pra cada agente"],regras:["Nunca compra, muda preço nem publica","Recado dele segue as regras de cada agente","Você pode responder ou desfazer qualquer foco"]}
 ];
 const TIMELINE=[
  ["01:04","Estrutura definida: Project + Skill + tarefa agendada"],["01:45","Caçador dividido em Buscador + Avaliador"],
  ["02:14","Avaliador: bot vira só triagem"],["09:28","Primeiro teste 100% pelo Chrome com Hunter Spy"],
  ["10:57","Primeiro aprovado: Nutren Control, ROI 64,6%"],["14:14","Financeiro contratado"],
- ["14:27","Buscador contratado"],["14:42","Avaliador usa a planilha Loja X como reserva"],
- ["16:40","Painel ao vivo"],["16:50","Sala em pixel art com agentes trabalhando"],["17:25","Diretoria no corredor: o Gerente coordena os dois"],["17:30","Buscador de hora em hora, com triagem de todas as promos"],["19:50","Vigia de Preço contratado: propostas com Sim/Não aqui no painel"],["20:05","O Sim aplica o preço na hora, direto do painel"],["20:20","Sala maior, nome em balão seguindo cada agente, movimento suave"],["20:40","Escritório redesenhado: vista de cima, mesas em 3D, gente de costas trabalhando"],["16/10 08:20","Time do Perfil X contratado: Métricas, Pauteiro e Roteirista, todo domingo 18h"],["16/10 09:40","Toque no agente abre a conversa: recado vai pra mesa dele. Quem precisa de você levanta a mão"],["16/10 09:45","Nomes que dizem o que cada agente faz"],["16/10 10:00","Gerente Geral contratado: o maestro dos dois times. Conciliador de Vendas ganha mesa"],["16/10 20:40","Cada time no seu Chrome (Loja X e Perfil X). Buscador 4x e Vigia 3x por dia pra economizar. Garimpeiro de Achados ganha mesa"],["21/10","Time enxugado: Buscador e Garimpeiro aposentados, Vigia 1x por dia (9h28). Time Perfil X usa a fórmula do Reels Audit e marca o que a fábrica de reels faz sem gravar"]
+ ["14:27","Buscador contratado"],["14:42","Avaliador usa a planilha do e-commerce como reserva"],
+ ["16:40","Painel ao vivo"],["16:50","Sala em pixel art com agentes trabalhando"],["17:25","Diretoria no corredor: o Gerente coordena os dois"],["17:30","Buscador de hora em hora, com triagem de todas as promos"],["19:50","Vigia de Preço contratado: propostas com Sim/Não aqui no painel"],["20:05","O Sim aplica o preço na hora, direto do painel"],["20:20","Sala maior, nome em balão seguindo cada agente, movimento suave"],["20:40","Escritório redesenhado: vista de cima, mesas em 3D, gente de costas trabalhando"],["16/10 08:20","Time do Agência contratado: Métricas, Pauteiro e Roteirista, todo domingo 18h"],["16/10 09:40","Toque no agente abre a conversa: recado vai pra mesa dele. Quem precisa de você levanta a mão"],["16/10 09:45","Nomes que dizem o que cada agente faz"],["16/10 10:00","Gerente Geral contratado: o maestro dos dois times. Conciliador de Vendas ganha mesa"],["16/10 20:40","Cada time no seu Chrome (E-commerce e agência). Buscador 4x e Vigia 3x por dia pra economizar. Garimpeiro de Achados ganha mesa"],["21/10","Time enxugado: Buscador e Garimpeiro aposentados, Vigia 1x por dia (9h28). Time da agência usa a fórmula do Reels Audit e marca o que a fábrica de reels faz sem gravar"]
 ];
 const STALE_MS=45*60e3;
 let estados={}, eventos=[];
@@ -156,8 +156,8 @@ function chaoAzulejo(x0,x1,y0,y1,c1,c2,lin,t){for(let y=y0;y<y1;y+=t)for(let x=x
 const bg=document.createElement("canvas");bg.width=W*S;bg.height=H*S;
 function drawFundo(){
   const b=bg.getContext("2d");b.setTransform(S,0,0,S,0,0);b.imageSmoothingEnabled=false;g=b;
-  chaoTabuas(0,WL);                                                      // Loja X: tábuas
-  chaoAzulejo(WR+ESP,W,TOPW,H,P.azulejo,P.azulejo2,P.rejunte,12);        // Perfil X: azulejo
+  chaoTabuas(0,WL);                                                      // E-commerce: tábuas
+  chaoAzulejo(WR+ESP,W,TOPW,H,P.azulejo,P.azulejo2,P.rejunte,12);        // Agência: azulejo
   chaoAzulejo(WL+ESP,WR,VIDRO_Y,H,P.corr,P.corr2,"#dcd7cc",11);          // corredor
   chaoAzulejo(WL+ESP,WR,TOPW,VIDRO_Y,P.carpete,P.carpete2,P.carpete2,4); // diretoria: carpete
   // parede do fundo, com profundidade
@@ -198,8 +198,8 @@ const MOVEIS=[
   {y:120,d:()=>bebedouro(194,120)}];
 /* ----- quem não está trabalhando anda pela sala, dormindo ----- */
 var tagsProntas=false;
-const AREAS={loja_x:[{x0:14,x1:44,y0:104,y1:118},{x0:110,x1:140,y0:104,y1:118},{x0:22,x1:62,y0:192,y1:206},{x0:94,x1:132,y0:192,y1:206},{x0:112,x1:144,y0:180,y1:190}],
-  perfil_x:[{x0:220,x1:250,y0:104,y1:118},{x0:322,x1:350,y0:104,y1:118},{x0:222,x1:268,y0:192,y1:206},{x0:282,x1:298,y0:180,y1:190}],
+const AREAS={ecommerce:[{x0:14,x1:44,y0:104,y1:118},{x0:110,x1:140,y0:104,y1:118},{x0:22,x1:62,y0:192,y1:206},{x0:94,x1:132,y0:192,y1:206},{x0:112,x1:144,y0:180,y1:190}],
+  agencia:[{x0:220,x1:250,y0:104,y1:118},{x0:322,x1:350,y0:104,y1:118},{x0:222,x1:268,y0:192,y1:206},{x0:282,x1:298,y0:180,y1:190}],
   diretoria:[{x0:166,x1:194,y0:76,y1:94}]};
 const walkers={};
 function areaDe(a){const zs=a.id==="gerente"?AREAS.diretoria:AREAS[a.area];
@@ -282,7 +282,7 @@ function renderConversa(){
     ${quando?`<form class="cv-form" id="cv-form"><label for="cv-texto" class="cv-nota">Mande a próxima tarefa ou um ajuste. Ele lê ${esc(quando)}.</label>
       <textarea id="cv-texto" maxlength="500" placeholder="Ex.: hoje foca em colecionáveis e ignora eletrônico abaixo de R$ 100"></textarea>
       <div class="acts"><button class="btn pri" type="submit">Mandar recado</button><button class="btn" type="button" data-ficha="1">Ver ficha</button><span class="cv-nota" id="cv-msg" role="status"></span></div></form>`
-    :`<p class="cv-nota">O Avaliador de Produtos trabalha quando você manda o link de uma promo num chat do projeto Loja X. Não tem agenda: é só mandar.</p><div><button class="btn" type="button" data-ficha="1">Ver ficha</button></div>`}`;
+    :`<p class="cv-nota">O Avaliador de Produtos trabalha quando você manda o link de uma promo num chat do projeto E-commerce. Não tem agenda: é só mandar.</p><div><button class="btn" type="button" data-ficha="1">Ver ficha</button></div>`}`;
   const t=document.getElementById("cv-texto");if(t&&rascunho)t.value=rascunho;
 }
 document.getElementById("cv-body").addEventListener("click",ev=>{
@@ -348,7 +348,7 @@ function hora(iso){const d=new Date(iso);return isNaN(d)?"":d.toLocaleString("pt
 function linkSeguro(u){try{const x=new URL(u);return x.protocol==="https:"?x.href:null}catch(e){return null}}
 function renderFeed(){
   const feed=document.getElementById("feed");
-  if(!eventos.length){feed.innerHTML=`<li><p class="empty">Nenhum registro ainda. Cada proposta do Vigia, relatório do Financeiro e pauta do Time Perfil X aparece aqui.</p></li>`;return}
+  if(!eventos.length){feed.innerHTML=`<li><p class="empty">Nenhum registro ainda. Cada proposta do Vigia, relatório do Financeiro e pauta do Time da agência aparece aqui.</p></li>`;return}
   feed.innerHTML=eventos.slice(0,15).map(e=>{const [cls,lab]=VLABEL[e.veredito]||VLABEL.info;const l=e.link&&linkSeguro(e.link);
     return `<li><time>${esc(hora(e.ts))}</time><div style="min-width:0"><span class="who-l">${esc(NOME_OF[e.agente]||e.agente)}</span><span class="v ${cls}">${lab}</span><div class="t">${esc(e.titulo)}</div>${e.resumo?`<div class="r">${esc(e.resumo)}</div>`:""}${l?`<a href="${esc(l)}" target="_blank" rel="noopener">Comprar</a>`:""}</div></li>`}).join("");
 }
@@ -365,7 +365,7 @@ function renderRelat(){
   document.getElementById("relat-itens").innerHTML=
     (Array.isArray(r.acoes)&&r.acoes.length?`<details open style="border-left-color:var(--accent)"><summary><span class="meta">Onde pôr tempo e dinheiro</span><span class="tit">As 3 ações da semana</span></summary><div class="corpo">${lista(r.acoes,"ol")}</div></details>`:"")
     +((r.travado&&r.travado.length)||(r.alertas&&r.alertas.length)?`<details open style="border-left-color:#f2b200"><summary><span class="meta">Precisa de você</span><span class="tit">Travado e alertas</span></summary><div class="corpo">${bloco("Esperando você",r.travado)}${bloco("Agentes com problema",r.alertas)}</div></details>`:"")
-    +proj("Loja X",r.loja_x,"var(--accent)")+proj("Perfil X Importa",r.perfil_x,"var(--spec)")
+    +proj("E-commerce",r.ecommerce,"var(--accent)")+proj("Agência de redes sociais",r.agencia,"var(--spec)")
     +(Array.isArray(r.ordens)&&r.ordens.length?`<details><summary><span class="meta">Orquestração</span><span class="tit">Foco que o Gerente deu a cada agente</span></summary><div class="corpo">${lista(r.ordens)}</div></details>`:"");
 }
 function renderPauta(){

@@ -14,14 +14,14 @@ Cada agente grava um registro com **`doc_id` determinístico** por data. Basta u
 
 | Tarefa | Prova de execução |
 |---|---|
-| Time Perfil X (domingo) | `pautas/<DOMINGO AAAA-MM-DD>` |
+| Time da agência (domingo) | `pautas/<DOMINGO AAAA-MM-DD>` |
 | Relatório Financeiro (segunda) | `eventos/financeiro-<HOJE AAAAMMDD>` |
 | Conciliador (segunda) | `eventos/conciliador-<HOJE AAAAMMDD>` |
 | Gerente Geral (segunda) | `relatorios/<HOJE AAAA-MM-DD>` |
 
 ## Ordem de re-disparo
 
-Time Perfil X → Financeiro → Conciliador → Gerente (por último, só se faltou, porque ele lê o que os outros gravarem).
+Time da agência → Financeiro → Conciliador → Gerente (por último, só se faltou, porque ele lê o que os outros gravarem).
 
 ## Por que importa
 

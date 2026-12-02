@@ -78,6 +78,6 @@ Formato curto de ADR: contexto, decisão e consequência. As decisões estão em
 | Dia 1, 16h50 | Sala em pixel art |
 | Dia 1, 19h50 | Vigia de Preço com propostas Sim/Não no painel |
 | Dia 1, 20h05 | O Sim aplica o preço na hora, direto do painel |
-| Dia 2 | Time Perfil X (3 agentes em cadeia), recados, mão levantada, Gerente Geral e Conciliador |
+| Dia 2 | Time da agência (3 agentes em cadeia), recados, mão levantada, Gerente Geral e Conciliador |
 | Dia 2, noite | Um perfil de navegador por negócio; Reserva de segunda |
 | Dia 7 | Time enxugado (ADR-010) |

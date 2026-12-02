@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Negócio** | Loja X |
+| **Negócio** | E-commerce |
 | **Gatilho** | Tarefa agendada, todo dia 9h28 (America/Sao_Paulo) |
 | **Ferramentas** | Hunter HUB MCP (`search_listings`, `get_catalogs_status`, `simulate_payout`, `update_listing_price`), Google Sheets (custo real), Claude in Chrome (fallback pelo site do ML) |
 | **Autonomia** | Propõe sozinho. Mudança de preço exige aprovação humana. |

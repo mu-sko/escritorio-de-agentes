@@ -54,8 +54,8 @@ erDiagram
     array acoes "exatamente 3"
     array travado
     array alertas
-    object loja_x
-    object perfil_x
+    object ecommerce
+    object agencia
   }
 ```
 
@@ -67,7 +67,7 @@ erDiagram
 | `eventos` | todos os agentes; painel (preço aplicado) | painel, Gerente, Reserva | Feed e trilha de auditoria |
 | `propostas` | Vigia (cria); painel (decide); Vigia (aplica) | painel, Vigia, Gerente | Fila de aprovação humana |
 | `ordens` | humano pelo painel; Gerente | agente destinatário | Recados assíncronos (caixa de entrada por agente) |
-| `pautas` | Time Perfil X | painel, Gerente, Reserva | Conteúdo da semana |
+| `pautas` | Time da agência | painel, Gerente, Reserva | Conteúdo da semana |
 | `relatorios` | Gerente | painel, Reserva | Visão semanal consolidada |
 
 ## Convenções

@@ -4,9 +4,9 @@
 
 | | |
 |---|---|
-| **Negócio** | Loja X |
+| **Negócio** | E-commerce |
 | **Gatilho** | Toda segunda 7h50 |
-| **Implementação** | Tarefa agendada + skill `loja-x-conciliar-vendas-ml` |
+| **Implementação** | Tarefa agendada + skill `ecommerce-conciliar-vendas-ml` |
 | **Ferramentas** | Hunter HUB MCP (`search_orders`, `get_order_detail`), Google Sheets (`get_values`, `update_values`) |
 | **Autonomia** | Escreve, mas com escopo de colunas travado |
 

@@ -69,10 +69,10 @@
         "type": "string"
       }
     },
-    "loja_x": {
+    "ecommerce": {
       "$ref": "#/$defs/proj"
     },
-    "perfil_x": {
+    "agencia": {
       "$ref": "#/$defs/proj"
     },
     "ordens": {

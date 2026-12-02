@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Negócio** | Loja X |
+| **Negócio** | E-commerce |
 | **Gatilho** | Toda segunda 6h56 (fecha a semana anterior, de segunda a domingo) |
 | **Ferramentas** | Hunter HUB MCP (`get_financial_summary`, `get_dre`, `search_orders`, `get_margin_alerts`, `get_abc_analysis`, `get_listing_activity`, `get_catalogs_status`, `get_fulfillment_costs`), Google Sheets (custo e estoque), Gmail (envio) |
 | **Autonomia** | Total, porque nunca escreve em anúncio nem planilha |

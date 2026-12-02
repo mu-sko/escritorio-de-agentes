@@ -4,11 +4,11 @@ Cada arquivo desta pasta é a **especificação de um agente**: papel, gatilho, 
 
 | Agente | Negócio | Gatilho | Autonomia | Arquivo |
 |---|---|---|---|---|
-| Avaliador de Produtos | Loja X | Sob demanda (link de oferta) | Total, só analisa | [avaliador-de-produtos.md](avaliador-de-produtos.md) |
-| Vigia de Anúncios | Loja X | Todo dia 9h28 | Propõe; aplica só com o Sim humano | [vigia-de-anuncios.md](vigia-de-anuncios.md) |
-| Relatório Financeiro | Loja X | Segunda 6h56 | Total, só lê | [relatorio-financeiro.md](relatorio-financeiro.md) |
-| Conciliador de Vendas | Loja X | Segunda 7h50 | Escreve só em colunas permitidas | [conciliador-de-vendas.md](conciliador-de-vendas.md) |
-| Time Perfil X (3 agentes em cadeia) | Perfil X | Domingo 17h52 | Rascunho, nunca publica | [time-perfil-x.md](time-perfil-x.md) |
+| Avaliador de Produtos | E-commerce | Sob demanda (link de oferta) | Total, só analisa | [avaliador-de-produtos.md](avaliador-de-produtos.md) |
+| Vigia de Anúncios | E-commerce | Todo dia 9h28 | Propõe; aplica só com o Sim humano | [vigia-de-anuncios.md](vigia-de-anuncios.md) |
+| Relatório Financeiro | E-commerce | Segunda 6h56 | Total, só lê | [relatorio-financeiro.md](relatorio-financeiro.md) |
+| Conciliador de Vendas | E-commerce | Segunda 7h50 | Escreve só em colunas permitidas | [conciliador-de-vendas.md](conciliador-de-vendas.md) |
+| Time da agência (3 agentes em cadeia) | Agência | Domingo 17h52 | Rascunho, nunca publica | [time-agencia.md](time-agencia.md) |
 | Gerente Geral | Os dois | Segunda 8h12 | Recomenda e dá foco aos agentes | [gerente-geral.md](gerente-geral.md) |
 | Reserva de segunda | Infra | Segunda 22h37 | Re-dispara só o que falhou | [reserva-de-segunda.md](reserva-de-segunda.md) |
 

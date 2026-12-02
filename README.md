@@ -12,7 +12,7 @@
 
 [**▶ Ver a demonstração ao vivo**](https://mu-sko.github.io/escritorio-de-agentes/) · [Arquitetura](docs/arquitetura.md) · [Agentes](agentes/) · [Decisões](docs/decisoes.md)
 
-<img src="docs/img/escritorio.png" alt="Painel do Escritório de Agentes: sala em pixel art com as mesas da Loja X, da Diretoria e da Perfil X Importa. Um agente trabalha na mesa e outro está de mão levantada esperando aprovação." width="900">
+<img src="docs/img/escritorio.png" alt="Painel do Escritório de Agentes: sala em pixel art com as mesas da E-commerce, da Diretoria e da Agência de redes sociais. Um agente trabalha na mesa e outro está de mão levantada esperando aprovação." width="900">
 
 </div>
 
@@ -22,8 +22,8 @@
 
 Eu toco dois negócios à noite, depois do expediente:
 
-- **Loja X**: revenda no Mercado Livre. Compro em promoção e revendo com margem. Exige avaliar ofertas, vigiar a concorrência de preço todo dia, conciliar vendas e fechar a semana.
-- **Perfil X Importa**: perfil no Instagram que ensina a importar. Exige ler métricas, planejar a pauta e escrever roteiros toda semana.
+- **E-commerce**: revenda no Mercado Livre. Compro em promoção e revendo com margem. Exige avaliar ofertas, vigiar a concorrência de preço todo dia, conciliar vendas e fechar a semana.
+- **Agência de redes sociais**: perfil no Instagram que ensina a importar. Exige ler métricas, planejar a pauta e escrever roteiros toda semana.
 
 Fazendo tudo à mão, eram horas de trabalho operacional por semana, e o que mais sofria era o que mais importava: decidir.
 
@@ -37,7 +37,7 @@ Sete agentes de IA, cada um com **um papel, uma agenda e limites claros**, que t
 | 👁️ **Vigia de Anúncios** | Vê quem está ganhando o catálogo e propõe preço novo. **Aplica só com o meu Sim** | Todo dia 9h28 |
 | 💰 **Relatório Financeiro** | Lucro, margem, ROI, capital parado e 3 ações da semana | Segunda 6h56 |
 | 🧾 **Conciliador de Vendas** | Lança as vendas do ML na planilha por FIFO e confere com o payout | Segunda 7h50 |
-| 🎬 **Time Perfil X** (3 em cadeia) | Métricas → pauta da semana → roteiros e legendas prontos | Domingo 17h52 |
+| 🎬 **Time da agência** (3 em cadeia) | Métricas → pauta da semana → roteiros e legendas prontos | Domingo 17h52 |
 | 🧠 **Gerente Geral** | Lê tudo o que o time fez, define 3 ações e dá o foco da semana a cada agente | Segunda 8h12 |
 | 🛟 **Reserva** | Confere o que não rodou por falta de crédito e re-dispara | Segunda 22h37 |
 
@@ -52,7 +52,7 @@ flowchart LR
     A2[Vigia]
     A3[Financeiro]
     A4[Conciliador]
-    A5[Time Perfil X]
+    A5[Time da agência]
     A6[Gerente]
     A7[Reserva]
   end

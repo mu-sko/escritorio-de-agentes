@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Negócio** | Loja X (revenda no Mercado Livre) |
+| **Negócio** | E-commerce (revenda no Mercado Livre) |
 | **Gatilho** | Sob demanda: o humano manda o link num chat do projeto |
 | **Implementação** | Skill do Claude (`analisador-produto-ml`) |
 | **Ferramentas** | Claude in Chrome (lê a loja e o painel do Hunter Spy), Hunter HUB MCP (`get_market_catalog`, `list_catalog_items`, `simulate_payout`), Google Sheets (só leitura) |

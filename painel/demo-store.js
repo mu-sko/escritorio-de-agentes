@@ -48,11 +48,11 @@
     },
     relatorios: {
       "2026-10-20": {
-        ts: iso(2 * D), semana: "13/10 a 19/10", resumo: "Loja X estável no automático; Perfil X ganhou tração com conteúdo educativo.",
+        ts: iso(2 * D), semana: "13/10 a 19/10", resumo: "E-commerce estável no automático; agência ganhou tração com conteúdo educativo.",
         acoes: ["Recomprar a garrafa térmica (ROI 38%, giro de 4 dias)", "Gravar os 2 Reels da pauta até quinta", "Liquidar os 2 encalhados há 40+ dias"],
         travado: ["1 preço esperando o seu Sim"], alertas: [],
-        loja_x: { titulo: "Lucro de R$ 1.284 (+12%)", rendeu: ["23 vendas", "Vigia recuperou 2 catálogos"], observacoes: ["Capital parado de R$ 640 em 2 itens"], melhorias: ["Avaliar 3 ofertas por semana no mínimo"] },
-        perfil_x: { titulo: "+212 seguidores", rendeu: ["Reel de taxas foi o melhor da semana"], observacoes: ["Unboxing sem gancho performa mal"], melhorias: ["Sempre abrir com a conta China × Brasil em R$"] },
+        ecommerce: { titulo: "Lucro de R$ 1.284 (+12%)", rendeu: ["23 vendas", "Vigia recuperou 2 catálogos"], observacoes: ["Capital parado de R$ 640 em 2 itens"], melhorias: ["Avaliar 3 ofertas por semana no mínimo"] },
+        agencia: { titulo: "+212 seguidores", rendeu: ["Reel de taxas foi o melhor da semana"], observacoes: ["Unboxing sem gancho performa mal"], melhorias: ["Sempre abrir com a conta China × Brasil em R$"] },
         ordens: ["Vigia: piso de ROI em colecionáveis"]
       }
     },

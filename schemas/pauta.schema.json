@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/mu-sko/escritorio-de-agentes/schemas/pauta.schema.json",
   "title": "pautas/<AAAA-MM-DD do domingo>",
-  "description": "Pauta da semana do Time Perfil X.",
+  "description": "Pauta da semana do Time da agência.",
   "type": "object",
   "required": [
     "ts",

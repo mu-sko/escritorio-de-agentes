@@ -12,7 +12,7 @@ flowchart TB
     S2[Financeiro<br/>seg 6h56]
     S3[Conciliador<br/>seg 7h50]
     S4[Gerente Geral<br/>seg 8h12]
-    S5[Time Perfil X<br/>dom 17h52]
+    S5[Time da agência<br/>dom 17h52]
     S6[Reserva<br/>seg 22h37]
     S7[Avaliador<br/>sob demanda]
   end
@@ -88,14 +88,14 @@ Ações com efeito externo (mudar preço) têm um estado `verificar` para result
 O plano tem limite semanal de uso, e o sistema foi desenhado em torno disso:
 
 - Horários fora do minuto 00 (evita a fila da hora cheia).
-- Time Perfil X em **uma sessão** com três etapas, em vez de três sessões relendo o mesmo contexto.
+- Time da agência em **uma sessão** com três etapas, em vez de três sessões relendo o mesmo contexto.
 - Filtros baratos antes dos caros no Avaliador (pré-filtro no varejo antes de gastar cota do Hunter).
 - Notificação só quando há algo acionável.
 - Agentes que não pagavam o custo foram aposentados (ver [decisões](decisoes.md)).
 
 ### 6. Isolamento entre negócios
 
-Cada negócio usa um perfil de navegador com a sua própria conta. O prompt fixa qual perfil usar e proíbe perguntar ou trocar. Assim, um agente da Perfil X nunca age logado na conta da Loja X, e vice-versa.
+Cada negócio usa um perfil de navegador com a sua própria conta. O prompt fixa qual perfil usar e proíbe perguntar ou trocar. Assim, um agente da Agência de redes sociais nunca age logado na conta da E-commerce, e vice-versa.
 
 ## Painel: como funciona por dentro
 

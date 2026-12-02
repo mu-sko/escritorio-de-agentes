@@ -5,7 +5,7 @@
     {
       "id": "avaliador",
       "nome": "Avaliador de Produtos",
-      "negocio": "loja_x",
+      "negocio": "ecommerce",
       "gatilho": {
         "tipo": "sob_demanda"
       },
@@ -15,7 +15,7 @@
     {
       "id": "vigia",
       "nome": "Vigia de Anúncios",
-      "negocio": "loja_x",
+      "negocio": "ecommerce",
       "gatilho": {
         "tipo": "cron",
         "expr": "28 9 * * *"
@@ -27,7 +27,7 @@
     {
       "id": "financeiro",
       "nome": "Relatório Financeiro",
-      "negocio": "loja_x",
+      "negocio": "ecommerce",
       "gatilho": {
         "tipo": "cron",
         "expr": "56 6 * * 1"
@@ -39,7 +39,7 @@
     {
       "id": "conciliador",
       "nome": "Conciliador de Vendas",
-      "negocio": "loja_x",
+      "negocio": "ecommerce",
       "gatilho": {
         "tipo": "cron",
         "expr": "50 7 * * 1"
@@ -49,9 +49,9 @@
       "spec": "agentes/conciliador-de-vendas.md"
     },
     {
-      "id": "time-perfil-x",
-      "nome": "Time Perfil X",
-      "negocio": "perfil_x",
+      "id": "time-agencia",
+      "nome": "Time da agência",
+      "negocio": "agencia",
       "mesas": [
         "metricas",
         "pauteiro",
@@ -63,7 +63,7 @@
       },
       "autonomia": "rascunho",
       "prova_execucao": "pautas/{AAAA-MM-DD}",
-      "spec": "agentes/time-perfil-x.md"
+      "spec": "agentes/time-agencia.md"
     },
     {
       "id": "gerente",
@@ -76,7 +76,7 @@
       "depende_de": [
         "financeiro",
         "conciliador",
-        "time-perfil-x"
+        "time-agencia"
       ],
       "autonomia": "recomenda",
       "prova_execucao": "relatorios/{AAAA-MM-DD}",
